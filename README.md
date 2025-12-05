@@ -30,7 +30,7 @@ It is recommended to use a virtual environment.
 ### 1. Clone the repository
 
 ```bash 
-git clone https://github.com/YesilayMustafa/YSA-Classification-Project.git cd YSA-Classification-Project 
+git clone https://github.com/YesilayMustafa/ANN-Classification-Project.git cd ANN-Classification-Project 
 ```
 
 ### 2. Install dependencies
